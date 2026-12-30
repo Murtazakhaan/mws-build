@@ -7,7 +7,7 @@ import {
   CalendarDays, Activity,
 } from "lucide-react";
 
-import logo from "@/assets/mws-logo.asset.json";
+import logo from "@/assets/mws-logo.svg";
 import hero from "@/assets/hero-mws.jpg";
 import svcElectrical from "@/assets/svc-electrical.jpg";
 import svcPlumbing from "@/assets/svc-plumbing.jpg";
@@ -206,7 +206,7 @@ function Index() {
         <div className={`mx-auto max-w-7xl px-4 md:px-6 transition-all duration-300 ${scrolled ? "glass rounded-2xl shadow-soft" : ""}`}>
           <div className="flex items-center justify-between gap-4 py-2">
             <button onClick={() => scrollTo("home")} className="flex items-center gap-3 min-w-0">
-              <img src={logo.url} alt="MWS Technical Services Co. logo" width={48} height={48} className="h-11 w-11 shrink-0 rounded-xl object-cover" />
+              <img src={logo} alt="MWS Technical Services Co. logo" width={48} height={48} className="h-11 w-11 shrink-0 rounded-xl object-cover" />
               <div className="hidden sm:block leading-tight min-w-0">
                 <div className="font-display font-extrabold text-base text-ink truncate">MWS</div>
                 <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground truncate">Technical Services Co.</div>
@@ -640,7 +640,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 md:px-6 py-16 grid md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <img src={logo.url} alt="MWS" width={48} height={48} className="h-12 w-12 rounded-xl bg-white p-1" />
+              <img src={logo} alt="MWS" width={48} height={48} className="h-12 w-12 rounded-xl bg-white p-1" />
               <div>
                 <div className="font-display font-extrabold text-white">MWS Technical Services Co.</div>
                 <div className="text-xs uppercase tracking-[0.2em] text-white/60">Dubai · UAE</div>
