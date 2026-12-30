@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" role="img" aria-labelledby="title">
+  <title id="title">MWS Technical Services Co.</title>
+  <path fill="#0798a5" d="M66 522C30 365 80 197 218 96 361-9 559 8 704 112 588 48 442 50 322 113 184 185 104 337 111 478c2 47 17 89 42 129z"/>
+  <path fill="#46545b" d="M437 99C277 164 178 316 179 466c1 117 74 219 184 269 80 36 178 40 270 9-145 16-277-30-343-125-61-89-67-218-25-329 38-101 111-173 172-191z"/>
+  <path fill="#0798a5" d="M254 410c82 97 205 150 327 147 84-2 157-31 216-86-45 75-128 124-225 132-137 11-261-55-318-193z"/>
+  <text x="284" y="368" font-family="Arial, Helvetica, sans-serif" font-size="168" font-style="italic" font-weight="700" letter-spacing="-8">
+    <tspan fill="#46545b">M</tspan><tspan fill="#0798a5">W</tspan><tspan fill="#46545b">S</tspan>
+  </text>
+  <text x="324" y="430" fill="#0798a5" font-family="Arial, Helvetica, sans-serif" font-size="39" font-style="italic" font-weight="700" letter-spacing="1.5">TECHNICAL SERVICES CO.</text>
+</svg>
